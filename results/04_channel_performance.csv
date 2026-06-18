@@ -1,0 +1,13 @@
+hotel_name,market_segment,distribution_channel,bookings,cancellations,cancellation_rate_pct,realized_adr,realized_revenue,hotel_revenue_share_pct
+City Hotel,Online TA,TA/TO,19149,6862,35.83,107.94,6965626.66,44.48
+City Hotel,Offline TA/TO,TA/TO,7625,2056,26.96,108.28,3145627.92,20.09
+City Hotel,Groups,Corporate,5464,1434,26.24,108.6,2335232.28,14.91
+City Hotel,Direct,Direct,4246,967,22.77,109.28,1890756.55,12.07
+City Hotel,Corporate,Corporate,2758,735,26.65,109.58,1149604.35,7.34
+City Hotel,Complementary,Corporate,416,109,26.2,105.84,172233.6,1.1
+Resort Hotel,Online TA,TA/TO,9750,3496,35.86,121.4,3942791.85,43.93
+Resort Hotel,Offline TA/TO,TA/TO,3903,1032,26.44,123.11,1869544.48,20.83
+Resort Hotel,Groups,Corporate,2858,757,26.49,121.37,1333227.33,14.86
+Resort Hotel,Direct,Direct,2212,511,23.1,121.37,1069871.93,11.92
+Resort Hotel,Corporate,Corporate,1426,388,27.21,121.79,669456.63,7.46
+Resort Hotel,Complementary,Corporate,193,54,27.98,121.44,89487.57,1.0

@@ -1,0 +1,17 @@
+hotel_name,deposit_type,lead_time_band,bookings,cancellations,value_lost,cancellation_rate_pct,risk_rank
+City Hotel,Non Refund,180+ days,502,367,215272.02,73.11,1
+City Hotel,Non Refund,90-179 days,1468,918,524708.74,62.53,2
+City Hotel,Non Refund,30-89 days,1830,986,558003.51,53.88,3
+City Hotel,Non Refund,0-29 days,589,305,166436.9,51.78,4
+City Hotel,No Deposit,180+ days,3943,1611,908303.78,40.86,5
+City Hotel,No Deposit,90-179 days,11589,3440,1944660.17,29.68,6
+City Hotel,No Deposit,30-89 days,15035,3517,2020105.34,23.39,7
+City Hotel,No Deposit,0-29 days,4621,992,561876.19,21.47,8
+Resort Hotel,Non Refund,180+ days,257,187,129215.35,72.76,1
+Resort Hotel,Non Refund,90-179 days,753,482,311548.89,64.01,2
+Resort Hotel,Non Refund,30-89 days,968,553,342448.6,57.13,3
+Resort Hotel,Non Refund,0-29 days,272,134,90780.12,49.26,4
+Resort Hotel,No Deposit,180+ days,2013,813,509439.48,40.39,5
+Resort Hotel,No Deposit,90-179 days,5936,1748,1103779.92,29.45,6
+Resort Hotel,No Deposit,30-89 days,7753,1860,1182046.13,23.99,7
+Resort Hotel,No Deposit,0-29 days,2351,451,290601.62,19.18,8

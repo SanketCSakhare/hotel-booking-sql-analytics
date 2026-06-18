@@ -1,0 +1,2 @@
+total_bookings,canceled_bookings,cancellation_rate_pct,realized_revenue,realized_adr,avg_length_of_stay,canceled_booking_value
+60000,18401,30.67,24633461.15,112.91,5.24,10880461.87

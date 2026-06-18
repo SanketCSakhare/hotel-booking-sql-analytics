@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+data/raw/*.csv
+data/raw/*.zip
+data/warehouse/*.db
+data/warehouse/*.sqlite
+

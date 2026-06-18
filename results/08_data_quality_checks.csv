@@ -1,0 +1,8 @@
+check_name,failed_rows
+duplicate_booking_id,0
+invalid_cancel_flag,0
+negative_lead_time,0
+negative_adr,0
+orphan_hotel_key,0
+orphan_channel_key,0
+orphan_date_key,0

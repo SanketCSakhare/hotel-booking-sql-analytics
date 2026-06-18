@@ -1,0 +1,47 @@
+{
+  "source_file": "hotel_bookings_demo.csv",
+  "bookings_loaded": 60000,
+  "queries_executed": [
+    {
+      "query": "01_executive_kpis.sql",
+      "rows": 1,
+      "output": "01_executive_kpis.csv"
+    },
+    {
+      "query": "02_monthly_revenue_trend.sql",
+      "rows": 26,
+      "output": "02_monthly_revenue_trend.csv"
+    },
+    {
+      "query": "03_cancellation_risk.sql",
+      "rows": 16,
+      "output": "03_cancellation_risk.csv"
+    },
+    {
+      "query": "04_channel_performance.sql",
+      "rows": 12,
+      "output": "04_channel_performance.csv"
+    },
+    {
+      "query": "05_guest_and_stay_analysis.sql",
+      "rows": 16,
+      "output": "05_guest_and_stay_analysis.csv"
+    },
+    {
+      "query": "06_country_concentration.sql",
+      "rows": 8,
+      "output": "06_country_concentration.csv"
+    },
+    {
+      "query": "07_operational_exceptions.sql",
+      "rows": 2,
+      "output": "07_operational_exceptions.csv"
+    },
+    {
+      "query": "08_data_quality_checks.sql",
+      "rows": 7,
+      "output": "08_data_quality_checks.csv"
+    }
+  ],
+  "quality_failures": 0
+}

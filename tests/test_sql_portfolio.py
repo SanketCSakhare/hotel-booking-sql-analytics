@@ -9,8 +9,13 @@ DB = ROOT / "data" / "warehouse" / "hotel_analytics.db"
 
 def test_warehouse_has_all_bookings():
     with sqlite3.connect(DB) as connection:
-        count = connection.execute("SELECT COUNT(*) FROM fact_booking").fetchone()[0]
-    assert count == 60_000
+        staging_count = connection.execute(
+            "SELECT COUNT(*) FROM stg_hotel_bookings"
+        ).fetchone()[0]
+        warehouse_count = connection.execute(
+            "SELECT COUNT(*) FROM fact_booking"
+        ).fetchone()[0]
+    assert warehouse_count == staging_count
 
 
 def test_quality_checks_pass():
@@ -28,4 +33,3 @@ def test_all_analysis_queries_export_results():
     expected = {f"{i:02d}_" for i in range(1, 9)}
     actual = {path.name[:3] for path in (ROOT / "results").glob("*.csv")}
     assert expected <= actual
-
